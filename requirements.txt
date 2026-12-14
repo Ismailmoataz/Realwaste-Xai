@@ -1,0 +1,15 @@
+torch
+torchvision
+scikit-learn
+pandas
+numpy
+pillow
+imagehash
+pyyaml
+tqdm
+matplotlib
+seaborn
+mlflow
+grad-cam
+lime
+streamlit

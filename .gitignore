@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+mlruns/
+data/raw/
+*.pt
+*.pth
+*.onnx
+*.zip
+artifacts/
+Realwaste/

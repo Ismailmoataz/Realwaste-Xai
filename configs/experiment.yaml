@@ -1,0 +1,25 @@
+seed: 42
+data_dir: "data/raw/RealWaste"
+manifest_path: "artifacts/splits/realwaste_splits.csv"
+image_size: 224
+
+splits:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+batch_size: 32
+num_workers: 4
+
+models:
+  - "baseline_cnn"
+  - "mobilenet_v3_large"
+  - "efficientnet_b0"
+
+training:
+  stage1_epochs: 10
+  stage2_epochs: 20
+  lr_head: 0.001
+  lr_finetune: 0.0001
+  weight_decay: 0.0001
+  patience: 5
