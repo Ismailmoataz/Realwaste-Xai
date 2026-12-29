@@ -1,0 +1,152 @@
+{
+  "baseline_cnn": {
+    "original": {
+      "num_samples": 716,
+      "accuracy": 0.581006,
+      "macro_f1": 0.586726,
+      "recall": {
+        "Cardboard": 0.6522,
+        "Food Organics": 0.6935,
+        "Glass": 0.7937,
+        "Metal": 0.475,
+        "Miscellaneous Trash": 0.3108,
+        "Paper": 0.4667,
+        "Plastic": 0.6115,
+        "Textile Trash": 0.5,
+        "Vegetation": 0.8182
+      }
+    },
+    "white": {
+      "num_samples": 716,
+      "accuracy": 0.099162,
+      "macro_f1": 0.026972,
+      "recall": {
+        "Cardboard": 1.0,
+        "Food Organics": 0.0,
+        "Glass": 0.0,
+        "Metal": 0.0,
+        "Miscellaneous Trash": 0.0,
+        "Paper": 0.0133,
+        "Plastic": 0.0,
+        "Textile Trash": 0.0208,
+        "Vegetation": 0.0
+      }
+    },
+    "gray": {
+      "num_samples": 716,
+      "accuracy": 0.146648,
+      "macro_f1": 0.063119,
+      "recall": {
+        "Cardboard": 0.0145,
+        "Food Organics": 0.0,
+        "Glass": 0.0,
+        "Metal": 0.2583,
+        "Miscellaneous Trash": 0.0,
+        "Paper": 0.9733,
+        "Plastic": 0.0,
+        "Textile Trash": 0.0,
+        "Vegetation": 0.0
+      }
+    }
+  },
+  "mobilenet_v3_large": {
+    "original": {
+      "num_samples": 716,
+      "accuracy": 0.916201,
+      "macro_f1": 0.923104,
+      "recall": {
+        "Cardboard": 0.8841,
+        "Food Organics": 0.9194,
+        "Glass": 0.9683,
+        "Metal": 0.9167,
+        "Miscellaneous Trash": 0.8243,
+        "Paper": 0.96,
+        "Plastic": 0.8849,
+        "Textile Trash": 0.9792,
+        "Vegetation": 0.9697
+      }
+    },
+    "white": {
+      "num_samples": 716,
+      "accuracy": 0.476257,
+      "macro_f1": 0.494654,
+      "recall": {
+        "Cardboard": 0.8696,
+        "Food Organics": 0.2903,
+        "Glass": 0.1587,
+        "Metal": 0.4833,
+        "Miscellaneous Trash": 0.5135,
+        "Paper": 0.56,
+        "Plastic": 0.3453,
+        "Textile Trash": 0.6875,
+        "Vegetation": 0.5152
+      }
+    },
+    "gray": {
+      "num_samples": 716,
+      "accuracy": 0.47905,
+      "macro_f1": 0.479963,
+      "recall": {
+        "Cardboard": 0.8841,
+        "Food Organics": 0.1774,
+        "Glass": 0.5556,
+        "Metal": 0.725,
+        "Miscellaneous Trash": 0.2838,
+        "Paper": 0.7733,
+        "Plastic": 0.2158,
+        "Textile Trash": 0.4375,
+        "Vegetation": 0.2879
+      }
+    }
+  },
+  "efficientnet_b0": {
+    "original": {
+      "num_samples": 716,
+      "accuracy": 0.924581,
+      "macro_f1": 0.930343,
+      "recall": {
+        "Cardboard": 0.9275,
+        "Food Organics": 0.9355,
+        "Glass": 0.9683,
+        "Metal": 0.9833,
+        "Miscellaneous Trash": 0.8649,
+        "Paper": 0.96,
+        "Plastic": 0.8201,
+        "Textile Trash": 1.0,
+        "Vegetation": 0.9545
+      }
+    },
+    "white": {
+      "num_samples": 716,
+      "accuracy": 0.52095,
+      "macro_f1": 0.519866,
+      "recall": {
+        "Cardboard": 0.8551,
+        "Food Organics": 0.1935,
+        "Glass": 0.381,
+        "Metal": 0.5333,
+        "Miscellaneous Trash": 0.4865,
+        "Paper": 0.5733,
+        "Plastic": 0.4388,
+        "Textile Trash": 0.75,
+        "Vegetation": 0.5758
+      }
+    },
+    "gray": {
+      "num_samples": 716,
+      "accuracy": 0.101955,
+      "macro_f1": 0.080872,
+      "recall": {
+        "Cardboard": 0.2899,
+        "Food Organics": 0.1935,
+        "Glass": 0.0,
+        "Metal": 0.0167,
+        "Miscellaneous Trash": 0.3243,
+        "Paper": 0.0533,
+        "Plastic": 0.0576,
+        "Textile Trash": 0.0,
+        "Vegetation": 0.0455
+      }
+    }
+  }
+}

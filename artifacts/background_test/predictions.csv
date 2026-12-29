@@ -1,0 +1,717 @@
+file,label,baseline_cnn_original,baseline_cnn_white,baseline_cnn_gray,mobilenet_v3_large_original,mobilenet_v3_large_white,mobilenet_v3_large_gray,efficientnet_b0_original,efficientnet_b0_white,efficientnet_b0_gray
+data/raw/RealWaste/Cardboard/Cardboard_1.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_104.jpg,Cardboard,Plastic,Cardboard,Paper,Plastic,Cardboard,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_110.jpg,Cardboard,Food Organics,Cardboard,Paper,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_116.jpg,Cardboard,Miscellaneous Trash,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_117.jpg,Cardboard,Food Organics,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Glass,Vegetation,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_122.jpg,Cardboard,Plastic,Cardboard,Metal,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_127.jpg,Cardboard,Plastic,Cardboard,Paper,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_13.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Food Organics
+data/raw/RealWaste/Cardboard/Cardboard_137.jpg,Cardboard,Food Organics,Cardboard,Metal,Cardboard,Cardboard,Metal,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_149.jpg,Cardboard,Plastic,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_151.jpg,Cardboard,Food Organics,Cardboard,Metal,Cardboard,Vegetation,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_156.jpg,Cardboard,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Cardboard,Plastic,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_159.jpg,Cardboard,Plastic,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_167.jpg,Cardboard,Plastic,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_172.jpg,Cardboard,Plastic,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_197.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_20.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_200.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_215.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_218.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_220.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_221.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_25.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_251.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_263.jpg,Cardboard,Cardboard,Cardboard,Paper,Paper,Paper,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_264.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_273.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_275.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_287.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_29.jpg,Cardboard,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_3.jpg,Cardboard,Glass,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_30.jpg,Cardboard,Miscellaneous Trash,Cardboard,Paper,Plastic,Cardboard,Miscellaneous Trash,Metal,Metal,Vegetation
+data/raw/RealWaste/Cardboard/Cardboard_303.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash,Vegetation
+data/raw/RealWaste/Cardboard/Cardboard_306.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Food Organics
+data/raw/RealWaste/Cardboard/Cardboard_326.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_333.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_338.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_35.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_353.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_361.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_363.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Miscellaneous Trash,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_370.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_371.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Vegetation
+data/raw/RealWaste/Cardboard/Cardboard_377.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_379.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_385.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_392.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_393.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_40.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_407.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_415.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_416.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_417.jpg,Cardboard,Glass,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_422.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_436.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_44.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Vegetation
+data/raw/RealWaste/Cardboard/Cardboard_441.jpg,Cardboard,Paper,Cardboard,Paper,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_449.jpg,Cardboard,Glass,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Food Organics
+data/raw/RealWaste/Cardboard/Cardboard_45.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_454.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_456.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_49.jpg,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_7.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Cardboard/Cardboard_71.jpg,Cardboard,Glass,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_78.jpg,Cardboard,Plastic,Cardboard,Paper,Cardboard,Textile Trash,Cardboard,Cardboard,Metal,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_81.jpg,Cardboard,Glass,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Metal,Textile Trash,Cardboard
+data/raw/RealWaste/Cardboard/Cardboard_83.jpg,Cardboard,Plastic,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_91.jpg,Cardboard,Cardboard,Cardboard,Paper,Cardboard,Miscellaneous Trash,Textile Trash,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Cardboard/Cardboard_94.jpg,Cardboard,Plastic,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_10.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Food Organics,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_100.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Miscellaneous Trash,Cardboard,Food Organics,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_101.jpg,Food Organics,Vegetation,Cardboard,Metal,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Vegetation,Plastic
+data/raw/RealWaste/Food Organics/Food Organics_122.jpg,Food Organics,Food Organics,Cardboard,Paper,Plastic,Cardboard,Cardboard,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_123.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Food Organics,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_129.jpg,Food Organics,Plastic,Cardboard,Paper,Food Organics,Miscellaneous Trash,Miscellaneous Trash,Food Organics,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_132.jpg,Food Organics,Plastic,Cardboard,Paper,Food Organics,Miscellaneous Trash,Cardboard,Food Organics,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_135.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Food Organics,Miscellaneous Trash,Plastic
+data/raw/RealWaste/Food Organics/Food Organics_146.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Food Organics,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_15.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_150.jpg,Food Organics,Plastic,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Plastic,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_16.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Metal,Food Organics,Cardboard,Vegetation
+data/raw/RealWaste/Food Organics/Food Organics_177.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Plastic,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_18.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Miscellaneous Trash,Paper,Food Organics,Food Organics,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_180.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Paper,Paper,Food Organics,Textile Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_189.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Cardboard,Food Organics,Cardboard,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_193.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Food Organics,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_200.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_211.jpg,Food Organics,Food Organics,Cardboard,Metal,Food Organics,Food Organics,Food Organics,Food Organics,Textile Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_212.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Food Organics,Food Organics,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_223.jpg,Food Organics,Miscellaneous Trash,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Food Organics,Food Organics,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_231.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Miscellaneous Trash,Miscellaneous Trash,Food Organics,Textile Trash,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_238.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_240.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Cardboard,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_242.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Plastic,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_245.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Plastic,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_246.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Food Organics,Food Organics,Plastic
+data/raw/RealWaste/Food Organics/Food Organics_247.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_249.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Miscellaneous Trash,Cardboard,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_255.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Paper,Food Organics,Vegetation,Plastic
+data/raw/RealWaste/Food Organics/Food Organics_257.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Textile Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_263.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Miscellaneous Trash,Cardboard,Food Organics,Textile Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_269.jpg,Food Organics,Vegetation,Cardboard,Metal,Food Organics,Textile Trash,Metal,Food Organics,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_277.jpg,Food Organics,Vegetation,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Food Organics,Food Organics,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_284.jpg,Food Organics,Vegetation,Cardboard,Paper,Food Organics,Vegetation,Metal,Food Organics,Textile Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_292.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_296.jpg,Food Organics,Vegetation,Cardboard,Paper,Food Organics,Textile Trash,Metal,Vegetation,Vegetation,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_309.jpg,Food Organics,Food Organics,Cardboard,Cardboard,Food Organics,Food Organics,Food Organics,Food Organics,Food Organics,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_312.jpg,Food Organics,Vegetation,Cardboard,Paper,Food Organics,Food Organics,Metal,Food Organics,Vegetation,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_322.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Textile Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_334.jpg,Food Organics,Vegetation,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_339.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Textile Trash,Miscellaneous Trash,Vegetation,Textile Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_343.jpg,Food Organics,Vegetation,Cardboard,Paper,Vegetation,Miscellaneous Trash,Metal,Miscellaneous Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_347.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Textile Trash,Vegetation,Food Organics,Food Organics,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_356.jpg,Food Organics,Vegetation,Cardboard,Paper,Food Organics,Food Organics,Cardboard,Food Organics,Vegetation,Vegetation
+data/raw/RealWaste/Food Organics/Food Organics_363.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Food Organics,Food Organics,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_373.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Textile Trash,Metal,Food Organics,Textile Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_375.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Textile Trash,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_379.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Miscellaneous Trash,Paper,Food Organics,Paper,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_383.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Miscellaneous Trash,Miscellaneous Trash,Food Organics,Glass,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_39.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Vegetation,Paper,Food Organics,Vegetation,Plastic
+data/raw/RealWaste/Food Organics/Food Organics_405.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Paper,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_411.jpg,Food Organics,Vegetation,Cardboard,Paper,Vegetation,Miscellaneous Trash,Cardboard,Food Organics,Textile Trash,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_5.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Textile Trash,Paper,Food Organics,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_51.jpg,Food Organics,Plastic,Cardboard,Paper,Food Organics,Cardboard,Cardboard,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_57.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Food Organics,Food Organics,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_61.jpg,Food Organics,Plastic,Cardboard,Paper,Food Organics,Food Organics,Cardboard,Food Organics,Food Organics,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_68.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Vegetation,Food Organics,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Food Organics/Food Organics_74.jpg,Food Organics,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Food Organics,Plastic,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_79.jpg,Food Organics,Vegetation,Cardboard,Paper,Food Organics,Vegetation,Miscellaneous Trash,Food Organics,Textile Trash,Food Organics
+data/raw/RealWaste/Food Organics/Food Organics_95.jpg,Food Organics,Food Organics,Cardboard,Paper,Food Organics,Miscellaneous Trash,Cardboard,Food Organics,Cardboard,Cardboard
+data/raw/RealWaste/Food Organics/Food Organics_96.jpg,Food Organics,Plastic,Cardboard,Paper,Food Organics,Miscellaneous Trash,Textile Trash,Food Organics,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Glass/Glass_100.jpg,Glass,Glass,Cardboard,Paper,Paper,Miscellaneous Trash,Cardboard,Glass,Plastic,Vegetation
+data/raw/RealWaste/Glass/Glass_102.jpg,Glass,Glass,Cardboard,Paper,Glass,Miscellaneous Trash,Paper,Glass,Plastic,Plastic
+data/raw/RealWaste/Glass/Glass_104.jpg,Glass,Glass,Cardboard,Paper,Glass,Glass,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_107.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Paper,Glass,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_121.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_125.jpg,Glass,Glass,Cardboard,Paper,Glass,Plastic,Plastic,Glass,Plastic,Cardboard
+data/raw/RealWaste/Glass/Glass_137.jpg,Glass,Glass,Cardboard,Paper,Glass,Metal,Glass,Glass,Metal,Plastic
+data/raw/RealWaste/Glass/Glass_166.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Glass/Glass_174.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Plastic,Cardboard
+data/raw/RealWaste/Glass/Glass_188.jpg,Glass,Glass,Cardboard,Paper,Glass,Plastic,Glass,Glass,Glass,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_195.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_198.jpg,Glass,Glass,Cardboard,Paper,Glass,Miscellaneous Trash,Cardboard,Glass,Textile Trash,Cardboard
+data/raw/RealWaste/Glass/Glass_199.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Glass/Glass_2.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Metal,Glass,Glass,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_200.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_206.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_208.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_213.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_222.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Glass/Glass_223.jpg,Glass,Miscellaneous Trash,Cardboard,Paper,Glass,Glass,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_225.jpg,Glass,Glass,Cardboard,Paper,Glass,Paper,Cardboard,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_231.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_235.jpg,Glass,Miscellaneous Trash,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_240.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Cardboard,Food Organics
+data/raw/RealWaste/Glass/Glass_26.jpg,Glass,Plastic,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_260.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_261.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_263.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_277.jpg,Glass,Glass,Cardboard,Paper,Glass,Plastic,Metal,Glass,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_278.jpg,Glass,Glass,Cardboard,Paper,Glass,Plastic,Plastic,Glass,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_279.jpg,Glass,Miscellaneous Trash,Cardboard,Paper,Glass,Metal,Glass,Glass,Glass,Food Organics
+data/raw/RealWaste/Glass/Glass_28.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_288.jpg,Glass,Glass,Cardboard,Paper,Glass,Glass,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_294.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Metal,Cardboard
+data/raw/RealWaste/Glass/Glass_297.jpg,Glass,Plastic,Cardboard,Paper,Glass,Miscellaneous Trash,Glass,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_304.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_307.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Glass/Glass_327.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_328.jpg,Glass,Glass,Cardboard,Paper,Glass,Metal,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_33.jpg,Glass,Glass,Cardboard,Paper,Glass,Glass,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_334.jpg,Glass,Vegetation,Cardboard,Paper,Glass,Glass,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_337.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Cardboard,Food Organics
+data/raw/RealWaste/Glass/Glass_35.jpg,Glass,Glass,Cardboard,Paper,Glass,Miscellaneous Trash,Cardboard,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_379.jpg,Glass,Miscellaneous Trash,Cardboard,Paper,Glass,Metal,Metal,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_384.jpg,Glass,Miscellaneous Trash,Cardboard,Paper,Glass,Glass,Metal,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_387.jpg,Glass,Glass,Cardboard,Paper,Glass,Plastic,Glass,Glass,Metal,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_392.jpg,Glass,Miscellaneous Trash,Cardboard,Paper,Glass,Glass,Cardboard,Glass,Glass,Food Organics
+data/raw/RealWaste/Glass/Glass_401.jpg,Glass,Glass,Cardboard,Paper,Glass,Glass,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_402.jpg,Glass,Glass,Cardboard,Paper,Metal,Cardboard,Cardboard,Plastic,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_410.jpg,Glass,Plastic,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Metal,Cardboard
+data/raw/RealWaste/Glass/Glass_411.jpg,Glass,Cardboard,Cardboard,Paper,Glass,Plastic,Glass,Glass,Glass,Vegetation
+data/raw/RealWaste/Glass/Glass_414.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Glass/Glass_417.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_53.jpg,Glass,Glass,Cardboard,Paper,Glass,Cardboard,Cardboard,Glass,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Glass/Glass_6.jpg,Glass,Glass,Cardboard,Paper,Glass,Glass,Glass,Plastic,Glass,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_68.jpg,Glass,Plastic,Cardboard,Paper,Glass,Cardboard,Paper,Glass,Glass,Textile Trash
+data/raw/RealWaste/Glass/Glass_69.jpg,Glass,Glass,Cardboard,Paper,Glass,Miscellaneous Trash,Glass,Glass,Plastic,Food Organics
+data/raw/RealWaste/Glass/Glass_76.jpg,Glass,Glass,Cardboard,Paper,Glass,Metal,Metal,Glass,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_78.jpg,Glass,Glass,Cardboard,Paper,Glass,Plastic,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_79.jpg,Glass,Glass,Cardboard,Paper,Glass,Glass,Glass,Glass,Glass,Cardboard
+data/raw/RealWaste/Glass/Glass_80.jpg,Glass,Glass,Cardboard,Paper,Glass,Miscellaneous Trash,Cardboard,Glass,Metal,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_9.jpg,Glass,Plastic,Cardboard,Paper,Glass,Metal,Glass,Glass,Glass,Miscellaneous Trash
+data/raw/RealWaste/Glass/Glass_99.jpg,Glass,Glass,Cardboard,Paper,Glass,Plastic,Glass,Glass,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_107.jpg,Metal,Glass,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_110.jpg,Metal,Glass,Cardboard,Paper,Metal,Textile Trash,Paper,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_111.jpg,Metal,Glass,Cardboard,Paper,Metal,Metal,Metal,Metal,Glass,Cardboard
+data/raw/RealWaste/Metal/Metal_123.jpg,Metal,Textile Trash,Cardboard,Paper,Metal,Metal,Metal,Metal,Glass,Cardboard
+data/raw/RealWaste/Metal/Metal_125.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_131.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_136.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_143.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Metal/Metal_16.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_161.jpg,Metal,Glass,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_17.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_170.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_172.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_174.jpg,Metal,Cardboard,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Vegetation
+data/raw/RealWaste/Metal/Metal_176.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_183.jpg,Metal,Plastic,Cardboard,Paper,Plastic,Metal,Plastic,Metal,Glass,Cardboard
+data/raw/RealWaste/Metal/Metal_195.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_207.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Metal,Cardboard,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Metal/Metal_218.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Metal/Metal_220.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_224.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_23.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_230.jpg,Metal,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Glass,Food Organics
+data/raw/RealWaste/Metal/Metal_245.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_248.jpg,Metal,Glass,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_250.jpg,Metal,Plastic,Cardboard,Paper,Plastic,Cardboard,Metal,Plastic,Glass,Cardboard
+data/raw/RealWaste/Metal/Metal_273.jpg,Metal,Metal,Cardboard,Metal,Metal,Miscellaneous Trash,Metal,Metal,Textile Trash,Food Organics
+data/raw/RealWaste/Metal/Metal_274.jpg,Metal,Metal,Cardboard,Metal,Metal,Cardboard,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_278.jpg,Metal,Glass,Cardboard,Paper,Plastic,Cardboard,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_290.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Vegetation
+data/raw/RealWaste/Metal/Metal_291.jpg,Metal,Cardboard,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_296.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_297.jpg,Metal,Plastic,Cardboard,Paper,Plastic,Cardboard,Metal,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Metal/Metal_306.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_307.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Food Organics
+data/raw/RealWaste/Metal/Metal_309.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_313.jpg,Metal,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_316.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Food Organics
+data/raw/RealWaste/Metal/Metal_317.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Metal/Metal_32.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Metal/Metal_324.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Paper,Cardboard
+data/raw/RealWaste/Metal/Metal_326.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Textile Trash,Food Organics
+data/raw/RealWaste/Metal/Metal_327.jpg,Metal,Food Organics,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_328.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Plastic,Cardboard
+data/raw/RealWaste/Metal/Metal_338.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_344.jpg,Metal,Plastic,Cardboard,Paper,Metal,Miscellaneous Trash,Metal,Metal,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_352.jpg,Metal,Metal,Cardboard,Metal,Metal,Cardboard,Metal,Metal,Miscellaneous Trash,Vegetation
+data/raw/RealWaste/Metal/Metal_354.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash,Plastic
+data/raw/RealWaste/Metal/Metal_355.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_362.jpg,Metal,Metal,Cardboard,Metal,Metal,Plastic,Metal,Metal,Metal,Plastic
+data/raw/RealWaste/Metal/Metal_369.jpg,Metal,Metal,Cardboard,Metal,Metal,Miscellaneous Trash,Metal,Metal,Textile Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_371.jpg,Metal,Metal,Cardboard,Paper,Metal,Textile Trash,Metal,Metal,Textile Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_378.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Paper,Metal,Textile Trash,Food Organics
+data/raw/RealWaste/Metal/Metal_39.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Food Organics
+data/raw/RealWaste/Metal/Metal_407.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_430.jpg,Metal,Metal,Cardboard,Metal,Metal,Miscellaneous Trash,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_439.jpg,Metal,Metal,Cardboard,Metal,Metal,Cardboard,Metal,Metal,Textile Trash,Food Organics
+data/raw/RealWaste/Metal/Metal_445.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_448.jpg,Metal,Metal,Cardboard,Metal,Metal,Textile Trash,Metal,Metal,Textile Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_453.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Plastic
+data/raw/RealWaste/Metal/Metal_464.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Metal,Paper
+data/raw/RealWaste/Metal/Metal_466.jpg,Metal,Metal,Paper,Metal,Metal,Miscellaneous Trash,Metal,Metal,Metal,Metal
+data/raw/RealWaste/Metal/Metal_469.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Metal
+data/raw/RealWaste/Metal/Metal_471.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Textile Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_480.jpg,Metal,Metal,Paper,Metal,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_49.jpg,Metal,Paper,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_492.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_494.jpg,Metal,Metal,Cardboard,Metal,Metal,Textile Trash,Metal,Metal,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_502.jpg,Metal,Metal,Cardboard,Metal,Metal,Cardboard,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_504.jpg,Metal,Metal,Cardboard,Paper,Metal,Textile Trash,Metal,Metal,Textile Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_508.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_519.jpg,Metal,Cardboard,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_520.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Metal,Food Organics
+data/raw/RealWaste/Metal/Metal_521.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Glass,Metal,Paper,Cardboard
+data/raw/RealWaste/Metal/Metal_522.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Textile Trash,Food Organics
+data/raw/RealWaste/Metal/Metal_526.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Textile Trash
+data/raw/RealWaste/Metal/Metal_53.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Cardboard,Paper,Metal,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_537.jpg,Metal,Cardboard,Cardboard,Metal,Metal,Metal,Metal,Metal,Textile Trash,Plastic
+data/raw/RealWaste/Metal/Metal_544.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Metal,Metal,Metal,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_545.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_549.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Cardboard,Glass,Miscellaneous Trash,Miscellaneous Trash,Food Organics
+data/raw/RealWaste/Metal/Metal_551.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_556.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_560.jpg,Metal,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Metal/Metal_561.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_573.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Vegetation,Cardboard
+data/raw/RealWaste/Metal/Metal_576.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_581.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_584.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Plastic,Cardboard
+data/raw/RealWaste/Metal/Metal_588.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Textile Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_594.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Metal/Metal_609.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Food Organics
+data/raw/RealWaste/Metal/Metal_611.jpg,Metal,Metal,Cardboard,Metal,Metal,Miscellaneous Trash,Metal,Metal,Textile Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_624.jpg,Metal,Metal,Cardboard,Paper,Metal,Textile Trash,Metal,Metal,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_626.jpg,Metal,Metal,Cardboard,Metal,Metal,Textile Trash,Metal,Metal,Textile Trash,Cardboard
+data/raw/RealWaste/Metal/Metal_627.jpg,Metal,Metal,Paper,Metal,Metal,Plastic,Metal,Metal,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_64.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_674.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Plastic
+data/raw/RealWaste/Metal/Metal_681.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Cardboard,Metal,Metal,Paper
+data/raw/RealWaste/Metal/Metal_688.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_693.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_703.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_72.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_722.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_726.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Metal/Metal_728.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Food Organics
+data/raw/RealWaste/Metal/Metal_729.jpg,Metal,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_736.jpg,Metal,Cardboard,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_738.jpg,Metal,Plastic,Cardboard,Paper,Metal,Textile Trash,Cardboard,Metal,Plastic,Food Organics
+data/raw/RealWaste/Metal/Metal_75.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_759.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_761.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_764.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Metal,Plastic
+data/raw/RealWaste/Metal/Metal_770.jpg,Metal,Metal,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Metal,Textile Trash
+data/raw/RealWaste/Metal/Metal_773.jpg,Metal,Metal,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Metal/Metal_777.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_88.jpg,Metal,Plastic,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_89.jpg,Metal,Miscellaneous Trash,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Vegetation
+data/raw/RealWaste/Metal/Metal_9.jpg,Metal,Vegetation,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Metal/Metal_90.jpg,Metal,Metal,Cardboard,Metal,Metal,Metal,Metal,Metal,Metal,Plastic
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_106.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_108.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Textile Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_127.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Paper,Paper,Metal,Miscellaneous Trash,Textile Trash,Food Organics
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_128.jpg,Miscellaneous Trash,Metal,Cardboard,Paper,Miscellaneous Trash,Paper,Paper,Miscellaneous Trash,Textile Trash,Food Organics
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_146.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Food Organics,Miscellaneous Trash,Paper,Food Organics,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_152.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_166.jpg,Miscellaneous Trash,Metal,Cardboard,Paper,Textile Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_169.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Food Organics
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_178.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_18.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Paper,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_180.jpg,Miscellaneous Trash,Metal,Paper,Metal,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_189.jpg,Miscellaneous Trash,Cardboard,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_193.jpg,Miscellaneous Trash,Cardboard,Cardboard,Paper,Miscellaneous Trash,Textile Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_195.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Paper,Textile Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_199.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_203.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_206.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_208.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_209.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Plastic,Metal,Plastic,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_22.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Paper,Food Organics
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_220.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_221.jpg,Miscellaneous Trash,Cardboard,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_223.jpg,Miscellaneous Trash,Textile Trash,Cardboard,Metal,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_23.jpg,Miscellaneous Trash,Textile Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Vegetation
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_237.jpg,Miscellaneous Trash,Cardboard,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_239.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_241.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_243.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_244.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_253.jpg,Miscellaneous Trash,Food Organics,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Vegetation
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_260.jpg,Miscellaneous Trash,Glass,Cardboard,Paper,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_262.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_277.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Vegetation,Cardboard,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_283.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_292.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Cardboard,Metal,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_294.jpg,Miscellaneous Trash,Glass,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Glass,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_298.jpg,Miscellaneous Trash,Paper,Cardboard,Paper,Cardboard,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Plastic
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_3.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_307.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Paper,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_314.jpg,Miscellaneous Trash,Glass,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_318.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_324.jpg,Miscellaneous Trash,Vegetation,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Plastic
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_327.jpg,Miscellaneous Trash,Vegetation,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Food Organics
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_337.jpg,Miscellaneous Trash,Vegetation,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_34.jpg,Miscellaneous Trash,Metal,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Vegetation
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_35.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_362.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_368.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Metal,Miscellaneous Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_378.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Paper,Vegetation,Glass,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_393.jpg,Miscellaneous Trash,Vegetation,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Vegetation
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_397.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_4.jpg,Miscellaneous Trash,Textile Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Textile Trash,Food Organics
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_406.jpg,Miscellaneous Trash,Textile Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Textile Trash,Plastic
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_41.jpg,Miscellaneous Trash,Textile Trash,Cardboard,Paper,Plastic,Plastic,Plastic,Textile Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_411.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Miscellaneous Trash,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_412.jpg,Miscellaneous Trash,Textile Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_415.jpg,Miscellaneous Trash,Food Organics,Cardboard,Paper,Miscellaneous Trash,Textile Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_419.jpg,Miscellaneous Trash,Plastic,Cardboard,Paper,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Plastic,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_430.jpg,Miscellaneous Trash,Food Organics,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_431.jpg,Miscellaneous Trash,Food Organics,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Textile Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_438.jpg,Miscellaneous Trash,Food Organics,Cardboard,Paper,Plastic,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Food Organics
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_443.jpg,Miscellaneous Trash,Vegetation,Cardboard,Metal,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_447.jpg,Miscellaneous Trash,Vegetation,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_450.jpg,Miscellaneous Trash,Vegetation,Cardboard,Paper,Miscellaneous Trash,Paper,Paper,Miscellaneous Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_46.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Cardboard,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_460.jpg,Miscellaneous Trash,Glass,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_471.jpg,Miscellaneous Trash,Vegetation,Cardboard,Paper,Miscellaneous Trash,Paper,Miscellaneous Trash,Textile Trash,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_477.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_48.jpg,Miscellaneous Trash,Metal,Cardboard,Metal,Cardboard,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_484.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_71.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Cardboard,Food Organics
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_85.jpg,Miscellaneous Trash,Textile Trash,Cardboard,Paper,Miscellaneous Trash,Cardboard,Cardboard,Miscellaneous Trash,Metal,Miscellaneous Trash
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_87.jpg,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Miscellaneous Trash/Miscellaneous Trash_9.jpg,Miscellaneous Trash,Metal,Cardboard,Paper,Metal,Cardboard,Metal,Miscellaneous Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_107.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_119.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Food Organics
+data/raw/RealWaste/Paper/Paper_122.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Textile Trash,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_13.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Food Organics
+data/raw/RealWaste/Paper/Paper_148.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_16.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_175.jpg,Paper,Glass,Cardboard,Paper,Paper,Cardboard,Paper,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_181.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_182.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_183.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Cardboard,Paper,Cardboard,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_184.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Paper,Cardboard,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_186.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Paper,Paper,Cardboard,Cardboard,Plastic
+data/raw/RealWaste/Paper/Paper_199.jpg,Paper,Glass,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_2.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_200.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Vegetation
+data/raw/RealWaste/Paper/Paper_214.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_218.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_22.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Cardboard,Cardboard
+data/raw/RealWaste/Paper/Paper_223.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_224.jpg,Paper,Miscellaneous Trash,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Plastic
+data/raw/RealWaste/Paper/Paper_229.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_232.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Cardboard
+data/raw/RealWaste/Paper/Paper_240.jpg,Paper,Metal,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_263.jpg,Paper,Miscellaneous Trash,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_265.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_271.jpg,Paper,Metal,Cardboard,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_273.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_274.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_276.jpg,Paper,Metal,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_282.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_29.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_31.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_311.jpg,Paper,Paper,Cardboard,Paper,Paper,Miscellaneous Trash,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_32.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Paper
+data/raw/RealWaste/Paper/Paper_325.jpg,Paper,Miscellaneous Trash,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Plastic
+data/raw/RealWaste/Paper/Paper_328.jpg,Paper,Metal,Cardboard,Metal,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_332.jpg,Paper,Metal,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_336.jpg,Paper,Metal,Cardboard,Metal,Metal,Cardboard,Cardboard,Paper,Cardboard,Cardboard
+data/raw/RealWaste/Paper/Paper_337.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Vegetation
+data/raw/RealWaste/Paper/Paper_340.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_349.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Paper,Paper,Paper,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_350.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Cardboard,Plastic
+data/raw/RealWaste/Paper/Paper_356.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Cardboard,Paper
+data/raw/RealWaste/Paper/Paper_361.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_364.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_368.jpg,Paper,Miscellaneous Trash,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_375.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Cardboard,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_383.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Paper
+data/raw/RealWaste/Paper/Paper_386.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_389.jpg,Paper,Plastic,Cardboard,Paper,Textile Trash,Textile Trash,Paper,Paper,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_393.jpg,Paper,Paper,Paper,Paper,Paper,Paper,Paper,Paper,Paper,Plastic
+data/raw/RealWaste/Paper/Paper_397.jpg,Paper,Plastic,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_414.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_417.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_421.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Food Organics
+data/raw/RealWaste/Paper/Paper_426.jpg,Paper,Cardboard,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_430.jpg,Paper,Plastic,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_439.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_445.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_458.jpg,Paper,Metal,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Cardboard
+data/raw/RealWaste/Paper/Paper_459.jpg,Paper,Textile Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Plastic
+data/raw/RealWaste/Paper/Paper_460.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Cardboard,Cardboard
+data/raw/RealWaste/Paper/Paper_464.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Cardboard
+data/raw/RealWaste/Paper/Paper_467.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Plastic
+data/raw/RealWaste/Paper/Paper_469.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper
+data/raw/RealWaste/Paper/Paper_471.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_473.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_475.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_48.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Paper,Paper,Paper,Cardboard,Cardboard
+data/raw/RealWaste/Paper/Paper_485.jpg,Paper,Textile Trash,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_54.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Cardboard
+data/raw/RealWaste/Paper/Paper_58.jpg,Paper,Food Organics,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Cardboard,Cardboard
+data/raw/RealWaste/Paper/Paper_77.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Cardboard
+data/raw/RealWaste/Paper/Paper_79.jpg,Paper,Paper,Cardboard,Paper,Paper,Paper,Paper,Paper,Paper,Miscellaneous Trash
+data/raw/RealWaste/Paper/Paper_80.jpg,Paper,Paper,Cardboard,Paper,Paper,Cardboard,Cardboard,Paper,Paper,Cardboard
+data/raw/RealWaste/Plastic/Plastic_1.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_105.jpg,Plastic,Textile Trash,Cardboard,Metal,Plastic,Plastic,Metal,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_107.jpg,Plastic,Textile Trash,Cardboard,Paper,Plastic,Plastic,Metal,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_112.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_113.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Metal,Plastic
+data/raw/RealWaste/Plastic/Plastic_121.jpg,Plastic,Cardboard,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Metal,Cardboard
+data/raw/RealWaste/Plastic/Plastic_142.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Metal,Cardboard,Plastic,Glass,Cardboard
+data/raw/RealWaste/Plastic/Plastic_149.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Glass,Glass,Plastic,Glass,Cardboard
+data/raw/RealWaste/Plastic/Plastic_151.jpg,Plastic,Plastic,Cardboard,Paper,Textile Trash,Plastic,Paper,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_153.jpg,Plastic,Cardboard,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_159.jpg,Plastic,Metal,Cardboard,Paper,Plastic,Plastic,Metal,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_168.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_171.jpg,Plastic,Textile Trash,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_175.jpg,Plastic,Textile Trash,Cardboard,Paper,Textile Trash,Cardboard,Paper,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_183.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Plastic,Miscellaneous Trash,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_188.jpg,Plastic,Metal,Cardboard,Paper,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_190.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Metal,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_2.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_202.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Glass,Cardboard
+data/raw/RealWaste/Plastic/Plastic_203.jpg,Plastic,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_204.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Plastic,Metal,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_207.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_219.jpg,Plastic,Plastic,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Cardboard,Miscellaneous Trash,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_236.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Glass,Cardboard
+data/raw/RealWaste/Plastic/Plastic_246.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Metal,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_253.jpg,Plastic,Plastic,Cardboard,Paper,Metal,Cardboard,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Plastic/Plastic_256.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_261.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Plastic/Plastic_270.jpg,Plastic,Paper,Cardboard,Paper,Plastic,Plastic,Metal,Plastic,Glass,Cardboard
+data/raw/RealWaste/Plastic/Plastic_277.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Plastic,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_279.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_284.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_289.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Cardboard,Cardboard,Glass,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_293.jpg,Plastic,Food Organics,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_294.jpg,Plastic,Food Organics,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_3.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_308.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_31.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_314.jpg,Plastic,Metal,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Metal,Food Organics
+data/raw/RealWaste/Plastic/Plastic_323.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_328.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Glass,Cardboard,Plastic,Plastic,Food Organics
+data/raw/RealWaste/Plastic/Plastic_330.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Metal,Plastic,Metal,Cardboard
+data/raw/RealWaste/Plastic/Plastic_336.jpg,Plastic,Textile Trash,Cardboard,Paper,Metal,Metal,Metal,Metal,Metal,Food Organics
+data/raw/RealWaste/Plastic/Plastic_349.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_351.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Food Organics
+data/raw/RealWaste/Plastic/Plastic_352.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Food Organics
+data/raw/RealWaste/Plastic/Plastic_354.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_357.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Plastic
+data/raw/RealWaste/Plastic/Plastic_363.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Metal,Metal,Metal,Metal,Cardboard
+data/raw/RealWaste/Plastic/Plastic_369.jpg,Plastic,Paper,Cardboard,Paper,Plastic,Cardboard,Paper,Paper,Cardboard,Food Organics
+data/raw/RealWaste/Plastic/Plastic_38.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_384.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_386.jpg,Plastic,Food Organics,Cardboard,Metal,Plastic,Miscellaneous Trash,Miscellaneous Trash,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_387.jpg,Plastic,Cardboard,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Plastic/Plastic_390.jpg,Plastic,Textile Trash,Cardboard,Paper,Plastic,Plastic,Paper,Plastic,Plastic,Plastic
+data/raw/RealWaste/Plastic/Plastic_396.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Metal,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_397.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_409.jpg,Plastic,Cardboard,Cardboard,Paper,Plastic,Cardboard,Cardboard,Metal,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_411.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_418.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Plastic
+data/raw/RealWaste/Plastic/Plastic_426.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Metal,Plastic,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Plastic/Plastic_433.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Glass,Glass,Plastic,Glass,Cardboard
+data/raw/RealWaste/Plastic/Plastic_437.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_439.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_45.jpg,Plastic,Food Organics,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_453.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_466.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Cardboard,Food Organics
+data/raw/RealWaste/Plastic/Plastic_477.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_478.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_484.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Paper,Cardboard
+data/raw/RealWaste/Plastic/Plastic_499.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Miscellaneous Trash,Cardboard,Plastic,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_5.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Metal,Metal,Plastic,Metal,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_501.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Cardboard,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_517.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Cardboard,Metal,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_537.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_539.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_540.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Vegetation
+data/raw/RealWaste/Plastic/Plastic_551.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Paper,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_556.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_562.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_569.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Metal,Plastic,Metal,Cardboard
+data/raw/RealWaste/Plastic/Plastic_572.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_58.jpg,Plastic,Food Organics,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Plastic
+data/raw/RealWaste/Plastic/Plastic_597.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_60.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Paper,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_601.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_606.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Miscellaneous Trash,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_607.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_643.jpg,Plastic,Food Organics,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_648.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_672.jpg,Plastic,Food Organics,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_684.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_687.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Paper,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_69.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Miscellaneous Trash,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_691.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_709.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Miscellaneous Trash,Plastic,Plastic,Plastic,Plastic
+data/raw/RealWaste/Plastic/Plastic_715.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_721.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Food Organics
+data/raw/RealWaste/Plastic/Plastic_722.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Food Organics
+data/raw/RealWaste/Plastic/Plastic_724.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_727.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_731.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Miscellaneous Trash,Paper,Plastic,Miscellaneous Trash,Textile Trash
+data/raw/RealWaste/Plastic/Plastic_739.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Miscellaneous Trash,Plastic,Plastic,Food Organics
+data/raw/RealWaste/Plastic/Plastic_749.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Textile Trash,Miscellaneous Trash,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_756.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Food Organics
+data/raw/RealWaste/Plastic/Plastic_762.jpg,Plastic,Food Organics,Cardboard,Paper,Plastic,Metal,Metal,Plastic,Metal,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_763.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_771.jpg,Plastic,Metal,Cardboard,Metal,Metal,Cardboard,Metal,Metal,Metal,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_776.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Glass,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Plastic/Plastic_778.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Cardboard,Glass,Plastic,Metal,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_786.jpg,Plastic,Glass,Cardboard,Paper,Glass,Cardboard,Glass,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_787.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Textile Trash,Metal,Plastic,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_788.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Plastic,Metal,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_792.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Plastic,Glass,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_793.jpg,Plastic,Glass,Cardboard,Paper,Glass,Glass,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_807.jpg,Plastic,Miscellaneous Trash,Cardboard,Metal,Plastic,Cardboard,Cardboard,Plastic,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Plastic/Plastic_812.jpg,Plastic,Glass,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_813.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Glass,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_815.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Metal,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_820.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_83.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Glass,Cardboard
+data/raw/RealWaste/Plastic/Plastic_837.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Food Organics,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_838.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Glass,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_842.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_853.jpg,Plastic,Plastic,Cardboard,Paper,Glass,Miscellaneous Trash,Glass,Miscellaneous Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Plastic/Plastic_86.jpg,Plastic,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_862.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Glass,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_865.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Cardboard,Plastic,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_869.jpg,Plastic,Metal,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_87.jpg,Plastic,Metal,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Plastic,Cardboard
+data/raw/RealWaste/Plastic/Plastic_88.jpg,Plastic,Plastic,Cardboard,Paper,Metal,Cardboard,Cardboard,Metal,Cardboard,Food Organics
+data/raw/RealWaste/Plastic/Plastic_884.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Plastic,Plastic,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_892.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Miscellaneous Trash,Plastic,Plastic,Plastic,Plastic
+data/raw/RealWaste/Plastic/Plastic_893.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Miscellaneous Trash,Plastic,Plastic,Plastic,Plastic
+data/raw/RealWaste/Plastic/Plastic_896.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Plastic,Glass,Plastic,Plastic,Miscellaneous Trash
+data/raw/RealWaste/Plastic/Plastic_911.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_913.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Miscellaneous Trash,Cardboard,Plastic,Cardboard,Cardboard
+data/raw/RealWaste/Plastic/Plastic_914.jpg,Plastic,Plastic,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Textile Trash
+data/raw/RealWaste/Plastic/Plastic_93.jpg,Plastic,Miscellaneous Trash,Cardboard,Paper,Plastic,Cardboard,Cardboard,Plastic,Plastic,Food Organics
+data/raw/RealWaste/Textile Trash/Textile Trash_10.jpg,Textile Trash,Metal,Cardboard,Paper,Textile Trash,Textile Trash,Cardboard,Textile Trash,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_104.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Miscellaneous Trash,Paper,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_109.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Cardboard,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_11.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_139.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_165.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Cardboard,Textile Trash,Cardboard,Vegetation
+data/raw/RealWaste/Textile Trash/Textile Trash_168.jpg,Textile Trash,Plastic,Cardboard,Paper,Textile Trash,Cardboard,Cardboard,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_179.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Cardboard,Textile Trash,Textile Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_188.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Paper,Textile Trash,Textile Trash,Vegetation
+data/raw/RealWaste/Textile Trash/Textile Trash_192.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_193.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Cardboard,Metal,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_194.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_195.jpg,Textile Trash,Metal,Cardboard,Metal,Textile Trash,Miscellaneous Trash,Metal,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_197.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Cardboard,Cardboard,Textile Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_2.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Miscellaneous Trash,Cardboard,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_202.jpg,Textile Trash,Metal,Cardboard,Paper,Textile Trash,Textile Trash,Cardboard,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_204.jpg,Textile Trash,Paper,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_210.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_222.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Vegetation
+data/raw/RealWaste/Textile Trash/Textile Trash_229.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_247.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Food Organics
+data/raw/RealWaste/Textile Trash/Textile Trash_251.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Food Organics
+data/raw/RealWaste/Textile Trash/Textile Trash_252.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_257.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Cardboard,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_264.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Paper,Textile Trash,Textile Trash,Food Organics
+data/raw/RealWaste/Textile Trash/Textile Trash_27.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Miscellaneous Trash,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_270.jpg,Textile Trash,Textile Trash,Textile Trash,Paper,Textile Trash,Miscellaneous Trash,Textile Trash,Textile Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_273.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Miscellaneous Trash,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_277.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Plastic
+data/raw/RealWaste/Textile Trash/Textile Trash_286.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Metal,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_287.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Miscellaneous Trash,Miscellaneous Trash,Miscellaneous Trash,Textile Trash,Cardboard,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_289.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Paper,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_293.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_299.jpg,Textile Trash,Plastic,Cardboard,Paper,Textile Trash,Metal,Metal,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_300.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Cardboard,Cardboard,Textile Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_308.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Miscellaneous Trash,Metal,Textile Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_311.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Textile Trash,Cardboard,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_48.jpg,Textile Trash,Plastic,Cardboard,Paper,Textile Trash,Textile Trash,Cardboard,Textile Trash,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_52.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Miscellaneous Trash,Miscellaneous Trash,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_61.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Plastic
+data/raw/RealWaste/Textile Trash/Textile Trash_63.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Cardboard,Textile Trash,Cardboard,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_68.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Textile Trash/Textile Trash_73.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_80.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Vegetation
+data/raw/RealWaste/Textile Trash/Textile Trash_85.jpg,Textile Trash,Textile Trash,Paper,Paper,Textile Trash,Textile Trash,Paper,Textile Trash,Textile Trash,Plastic
+data/raw/RealWaste/Textile Trash/Textile Trash_87.jpg,Textile Trash,Textile Trash,Paper,Paper,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Textile Trash,Plastic
+data/raw/RealWaste/Textile Trash/Textile Trash_94.jpg,Textile Trash,Miscellaneous Trash,Cardboard,Paper,Textile Trash,Miscellaneous Trash,Paper,Textile Trash,Textile Trash,Cardboard
+data/raw/RealWaste/Textile Trash/Textile Trash_98.jpg,Textile Trash,Textile Trash,Cardboard,Paper,Textile Trash,Miscellaneous Trash,Textile Trash,Textile Trash,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_110.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation
+data/raw/RealWaste/Vegetation/Vegetation_137.jpg,Vegetation,Vegetation,Paper,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_139.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Textile Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_144.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_145.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_147.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_15.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Cardboard,Vegetation,Textile Trash,Textile Trash
+data/raw/RealWaste/Vegetation/Vegetation_153.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_158.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_164.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_17.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Food Organics
+data/raw/RealWaste/Vegetation/Vegetation_171.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Metal,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_174.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Miscellaneous Trash,Miscellaneous Trash,Vegetation,Miscellaneous Trash,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_184.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Cardboard,Cardboard,Vegetation,Cardboard,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_185.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Cardboard,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_200.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Textile Trash,Cardboard,Vegetation,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_201.jpg,Vegetation,Miscellaneous Trash,Cardboard,Paper,Vegetation,Vegetation,Metal,Vegetation,Textile Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_213.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation
+data/raw/RealWaste/Vegetation/Vegetation_234.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Cardboard,Cardboard,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_235.jpg,Vegetation,Miscellaneous Trash,Cardboard,Paper,Vegetation,Miscellaneous Trash,Cardboard,Vegetation,Textile Trash,Vegetation
+data/raw/RealWaste/Vegetation/Vegetation_241.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_242.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Plastic
+data/raw/RealWaste/Vegetation/Vegetation_251.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Cardboard,Cardboard,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_255.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Textile Trash,Food Organics,Food Organics,Textile Trash,Food Organics
+data/raw/RealWaste/Vegetation/Vegetation_259.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Metal,Cardboard,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_261.jpg,Vegetation,Vegetation,Cardboard,Paper,Metal,Metal,Metal,Vegetation,Metal,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_270.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Cardboard,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_278.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Cardboard,Cardboard,Vegetation,Cardboard,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_289.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Vegetation,Vegetation,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_291.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Textile Trash,Cardboard,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_30.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Metal,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_305.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_306.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Textile Trash,Metal,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_320.jpg,Vegetation,Food Organics,Cardboard,Paper,Vegetation,Miscellaneous Trash,Miscellaneous Trash,Vegetation,Vegetation,Plastic
+data/raw/RealWaste/Vegetation/Vegetation_321.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Miscellaneous Trash,Cardboard,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_323.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Textile Trash,Cardboard,Vegetation,Textile Trash,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_331.jpg,Vegetation,Miscellaneous Trash,Cardboard,Paper,Vegetation,Miscellaneous Trash,Textile Trash,Vegetation,Cardboard,Plastic
+data/raw/RealWaste/Vegetation/Vegetation_347.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Textile Trash,Cardboard,Vegetation,Cardboard,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_348.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Cardboard,Cardboard,Vegetation,Metal,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_368.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Cardboard,Cardboard,Vegetation,Plastic,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_369.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Cardboard,Cardboard,Vegetation,Glass,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_380.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Cardboard,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_386.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Cardboard,Vegetation,Textile Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_390.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Cardboard,Cardboard,Vegetation,Textile Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_394.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Paper,Paper,Vegetation,Textile Trash,Food Organics
+data/raw/RealWaste/Vegetation/Vegetation_400.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Metal,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_402.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Cardboard,Cardboard,Vegetation,Cardboard,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_404.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Miscellaneous Trash,Cardboard,Vegetation,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_41.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Metal,Cardboard,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_419.jpg,Vegetation,Miscellaneous Trash,Cardboard,Paper,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_420.jpg,Vegetation,Miscellaneous Trash,Cardboard,Paper,Vegetation,Miscellaneous Trash,Cardboard,Vegetation,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_427.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Textile Trash,Cardboard,Vegetation,Miscellaneous Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_436.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_53.jpg,Vegetation,Food Organics,Cardboard,Metal,Vegetation,Vegetation,Metal,Vegetation,Vegetation,Plastic
+data/raw/RealWaste/Vegetation/Vegetation_61.jpg,Vegetation,Food Organics,Cardboard,Paper,Vegetation,Vegetation,Cardboard,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_63.jpg,Vegetation,Food Organics,Cardboard,Paper,Food Organics,Food Organics,Food Organics,Vegetation,Textile Trash,Plastic
+data/raw/RealWaste/Vegetation/Vegetation_64.jpg,Vegetation,Food Organics,Cardboard,Paper,Vegetation,Food Organics,Food Organics,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_70.jpg,Vegetation,Food Organics,Cardboard,Paper,Vegetation,Miscellaneous Trash,Cardboard,Food Organics,Paper,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_71.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Metal,Food Organics,Vegetation,Food Organics
+data/raw/RealWaste/Vegetation/Vegetation_72.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Miscellaneous Trash,Vegetation,Vegetation,Plastic
+data/raw/RealWaste/Vegetation/Vegetation_79.jpg,Vegetation,Miscellaneous Trash,Cardboard,Paper,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_8.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Miscellaneous Trash,Cardboard,Vegetation,Textile Trash,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_80.jpg,Vegetation,Vegetation,Cardboard,Metal,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Plastic
+data/raw/RealWaste/Vegetation/Vegetation_85.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Vegetation,Vegetation,Vegetation,Miscellaneous Trash
+data/raw/RealWaste/Vegetation/Vegetation_88.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Paper,Vegetation,Vegetation,Cardboard
+data/raw/RealWaste/Vegetation/Vegetation_9.jpg,Vegetation,Vegetation,Cardboard,Paper,Vegetation,Vegetation,Cardboard,Vegetation,Vegetation,Cardboard

@@ -1,0 +1,183 @@
+{
+  "num_samples": 716,
+  "accuracy": 0.916201,
+  "macro_precision": 0.92441,
+  "macro_recall": 0.922935,
+  "macro_f1": 0.923104,
+  "weighted_precision": 0.916721,
+  "weighted_recall": 0.916201,
+  "weighted_f1": 0.915998,
+  "per_class": {
+    "Cardboard": {
+      "precision": 0.968254,
+      "recall": 0.884058,
+      "f1": 0.924242,
+      "support": 69
+    },
+    "Food Organics": {
+      "precision": 0.966102,
+      "recall": 0.919355,
+      "f1": 0.942149,
+      "support": 62
+    },
+    "Glass": {
+      "precision": 0.953125,
+      "recall": 0.968254,
+      "f1": 0.96063,
+      "support": 63
+    },
+    "Metal": {
+      "precision": 0.894309,
+      "recall": 0.916667,
+      "f1": 0.90535,
+      "support": 120
+    },
+    "Miscellaneous Trash": {
+      "precision": 0.871429,
+      "recall": 0.824324,
+      "f1": 0.847222,
+      "support": 74
+    },
+    "Paper": {
+      "precision": 0.935065,
+      "recall": 0.96,
+      "f1": 0.947368,
+      "support": 75
+    },
+    "Plastic": {
+      "precision": 0.87234,
+      "recall": 0.884892,
+      "f1": 0.878571,
+      "support": 139
+    },
+    "Textile Trash": {
+      "precision": 0.903846,
+      "recall": 0.979167,
+      "f1": 0.94,
+      "support": 48
+    },
+    "Vegetation": {
+      "precision": 0.955224,
+      "recall": 0.969697,
+      "f1": 0.962406,
+      "support": 66
+    }
+  },
+  "confusion_matrix": [
+    [
+      61,
+      0,
+      0,
+      0,
+      2,
+      3,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      57,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      61,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      110,
+      1,
+      0,
+      9,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      61,
+      1,
+      5,
+      2,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      72,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      8,
+      3,
+      0,
+      123,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      47,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      64
+    ]
+  ],
+  "split": "test",
+  "model_name": "mobilenet_v3_large",
+  "device": "cuda",
+  "inference_latency": {
+    "batch_1": {
+      "batch_size": 1,
+      "ms_per_batch": 5.3772,
+      "ms_per_image": 5.3772
+    },
+    "batch_32": {
+      "batch_size": 32,
+      "ms_per_batch": 30.4618,
+      "ms_per_image": 0.9519
+    }
+  },
+  "checkpoint_size_mb": 16.2708
+}

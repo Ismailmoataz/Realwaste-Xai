@@ -1,12 +1,21 @@
-﻿__pycache__/
+# Python
+__pycache__/
 *.py[cod]
-.venv/
-venv/
-mlruns/
-data/raw/
-*.pt
-*.pth
-*.onnx
+.ipynb_checkpoints/
+/.venv/
+/venv/
+
+# Datasets (download links are in the README)
+/data/
+/Extra Data/
+/Realwaste/
+
+# Local files
+/mlruns/
+/outputs/
+/_to_delete/
 *.zip
-artifacts/
-Realwaste/
+/Drive Link.txt
+/RealWaste Classification & XAI.pptx
+/Selected Topics in Ai.pdf
+~$*

@@ -1,0 +1,8 @@
+{
+  "images_found": 11896,
+  "removed_realwaste_overlap": 0,
+  "removed_conflicting_labels": 6,
+  "removed_exact_duplicates": 16,
+  "images_used_main": 5565,
+  "images_used_extra": 6309
+}

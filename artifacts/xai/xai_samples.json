@@ -1,0 +1,836 @@
+{
+  "device": "cuda",
+  "num_samples": 12,
+  "lime_num_samples": 300,
+  "overview_grid": "artifacts/xai/xai_overview_grid.png",
+  "samples": [
+    {
+      "sample_id": "sample_01",
+      "test_index": 79,
+      "filepath": "data/raw/RealWaste/Food Organics/Food Organics_150.jpg",
+      "true_label": "Food Organics",
+      "class_idx": 1,
+      "category": "near_duplicate",
+      "selection_reason": "Cross-class near-duplicate cluster (Food Organics/Metal)",
+      "grid_path": "artifacts/xai/sample_01_near_duplicate_food_organics.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Plastic",
+          "confidence": 0.48631,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Plastic",
+              "probability": 0.48631
+            },
+            {
+              "label": "Food Organics",
+              "probability": 0.317144
+            },
+            {
+              "label": "Glass",
+              "probability": 0.083017
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Food Organics",
+          "confidence": 0.943444,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Food Organics",
+              "probability": 0.943444
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.040602
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.015237
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Food Organics",
+          "confidence": 0.999339,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Food Organics",
+              "probability": 0.999339
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.000393
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.000221
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_02",
+      "test_index": 235,
+      "filepath": "data/raw/RealWaste/Metal/Metal_326.jpg",
+      "true_label": "Metal",
+      "class_idx": 3,
+      "category": "near_duplicate",
+      "selection_reason": "Cross-class near-duplicate cluster (Food Organics/Metal)",
+      "grid_path": "artifacts/xai/sample_02_near_duplicate_metal.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Plastic",
+          "confidence": 0.320394,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Plastic",
+              "probability": 0.320394
+            },
+            {
+              "label": "Food Organics",
+              "probability": 0.233834
+            },
+            {
+              "label": "Glass",
+              "probability": 0.2267
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Metal",
+          "confidence": 0.999802,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.999802
+            },
+            {
+              "label": "Cardboard",
+              "probability": 6.8e-05
+            },
+            {
+              "label": "Glass",
+              "probability": 4.4e-05
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Metal",
+          "confidence": 0.999642,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.999642
+            },
+            {
+              "label": "Textile Trash",
+              "probability": 0.000276
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 6e-05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_03",
+      "test_index": 489,
+      "filepath": "data/raw/RealWaste/Plastic/Plastic_256.jpg",
+      "true_label": "Plastic",
+      "class_idx": 6,
+      "category": "misclassified",
+      "selection_reason": "Misclassified Metal/Plastic (Plastic -> Metal)",
+      "grid_path": "artifacts/xai/sample_03_misclassified_plastic.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Miscellaneous Trash",
+          "confidence": 0.308371,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.308371
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.255255
+            },
+            {
+              "label": "Cardboard",
+              "probability": 0.178345
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Metal",
+          "confidence": 0.997445,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.997445
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.001612
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.000821
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Metal",
+          "confidence": 0.997842,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.997842
+            },
+            {
+              "label": "Textile Trash",
+              "probability": 0.000763
+            },
+            {
+              "label": "Glass",
+              "probability": 0.000379
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_04",
+      "test_index": 593,
+      "filepath": "data/raw/RealWaste/Plastic/Plastic_88.jpg",
+      "true_label": "Plastic",
+      "class_idx": 6,
+      "category": "misclassified",
+      "selection_reason": "Misclassified Metal/Plastic (Plastic -> Metal)",
+      "grid_path": "artifacts/xai/sample_04_misclassified_plastic.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Plastic",
+          "confidence": 0.423955,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Plastic",
+              "probability": 0.423955
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.287404
+            },
+            {
+              "label": "Metal",
+              "probability": 0.150699
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Metal",
+          "confidence": 0.999133,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.999133
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.000742
+            },
+            {
+              "label": "Cardboard",
+              "probability": 0.000115
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Metal",
+          "confidence": 0.996806,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.996806
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.00231
+            },
+            {
+              "label": "Cardboard",
+              "probability": 0.000703
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_05",
+      "test_index": 570,
+      "filepath": "data/raw/RealWaste/Plastic/Plastic_771.jpg",
+      "true_label": "Plastic",
+      "class_idx": 6,
+      "category": "misclassified",
+      "selection_reason": "Misclassified Metal/Plastic (Plastic -> Metal)",
+      "grid_path": "artifacts/xai/sample_05_misclassified_plastic.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Metal",
+          "confidence": 0.377795,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.377795
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.251455
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.12219
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Metal",
+          "confidence": 0.707383,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.707383
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.221935
+            },
+            {
+              "label": "Glass",
+              "probability": 0.070384
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Metal",
+          "confidence": 0.948056,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.948056
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.050457
+            },
+            {
+              "label": "Glass",
+              "probability": 0.000739
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_06",
+      "test_index": 468,
+      "filepath": "data/raw/RealWaste/Plastic/Plastic_121.jpg",
+      "true_label": "Plastic",
+      "class_idx": 6,
+      "category": "misclassified",
+      "selection_reason": "Misclassified Metal/Plastic (Plastic -> Metal)",
+      "grid_path": "artifacts/xai/sample_06_misclassified_plastic.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Cardboard",
+          "confidence": 0.306113,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Cardboard",
+              "probability": 0.306113
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.264796
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.161333
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Metal",
+          "confidence": 0.569339,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.569339
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.380903
+            },
+            {
+              "label": "Textile Trash",
+              "probability": 0.031404
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Metal",
+          "confidence": 0.935966,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.935966
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.061549
+            },
+            {
+              "label": "Glass",
+              "probability": 0.001316
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_07",
+      "test_index": 509,
+      "filepath": "data/raw/RealWaste/Plastic/Plastic_354.jpg",
+      "true_label": "Plastic",
+      "class_idx": 6,
+      "category": "misclassified",
+      "selection_reason": "Misclassified Metal/Plastic (Plastic -> Metal)",
+      "grid_path": "artifacts/xai/sample_07_misclassified_plastic.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Plastic",
+          "confidence": 0.339684,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Plastic",
+              "probability": 0.339684
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.251417
+            },
+            {
+              "label": "Metal",
+              "probability": 0.194455
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Plastic",
+          "confidence": 0.895015,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Plastic",
+              "probability": 0.895015
+            },
+            {
+              "label": "Glass",
+              "probability": 0.080096
+            },
+            {
+              "label": "Metal",
+              "probability": 0.021204
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Metal",
+          "confidence": 0.934733,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.934733
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.044752
+            },
+            {
+              "label": "Glass",
+              "probability": 0.010607
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_08",
+      "test_index": 254,
+      "filepath": "data/raw/RealWaste/Metal/Metal_464.jpg",
+      "true_label": "Metal",
+      "class_idx": 3,
+      "category": "high_conf_correct",
+      "selection_reason": "High-confidence correct (Metal, conf=1.000)",
+      "grid_path": "artifacts/xai/sample_08_high_conf_correct_metal.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Metal",
+          "confidence": 0.297559,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.297559
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.257062
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.231288
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Metal",
+          "confidence": 0.999821,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.999821
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.000154
+            },
+            {
+              "label": "Textile Trash",
+              "probability": 1e-05
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Metal",
+          "confidence": 0.999999,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Metal",
+              "probability": 0.999999
+            },
+            {
+              "label": "Glass",
+              "probability": 0.0
+            },
+            {
+              "label": "Textile Trash",
+              "probability": 0.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_09",
+      "test_index": 624,
+      "filepath": "data/raw/RealWaste/Textile Trash/Textile Trash_252.jpg",
+      "true_label": "Textile Trash",
+      "class_idx": 7,
+      "category": "high_conf_correct",
+      "selection_reason": "High-confidence correct (Textile Trash, conf=1.000)",
+      "grid_path": "artifacts/xai/sample_09_high_conf_correct_textile_trash.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Miscellaneous Trash",
+          "confidence": 0.330449,
+          "correct": false,
+          "top3": [
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.330449
+            },
+            {
+              "label": "Textile Trash",
+              "probability": 0.280563
+            },
+            {
+              "label": "Metal",
+              "probability": 0.188289
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Textile Trash",
+          "confidence": 0.999709,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Textile Trash",
+              "probability": 0.999709
+            },
+            {
+              "label": "Paper",
+              "probability": 0.000227
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 5.4e-05
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Textile Trash",
+          "confidence": 0.999998,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Textile Trash",
+              "probability": 0.999998
+            },
+            {
+              "label": "Paper",
+              "probability": 1e-06
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 1e-06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_10",
+      "test_index": 681,
+      "filepath": "data/raw/RealWaste/Vegetation/Vegetation_305.jpg",
+      "true_label": "Vegetation",
+      "class_idx": 8,
+      "category": "high_conf_correct",
+      "selection_reason": "High-confidence correct (Vegetation, conf=1.000)",
+      "grid_path": "artifacts/xai/sample_10_high_conf_correct_vegetation.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Vegetation",
+          "confidence": 0.939977,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Vegetation",
+              "probability": 0.939977
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.041325
+            },
+            {
+              "label": "Food Organics",
+              "probability": 0.013626
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Vegetation",
+          "confidence": 1.0,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Vegetation",
+              "probability": 1.0
+            },
+            {
+              "label": "Food Organics",
+              "probability": 0.0
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 0.0
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Vegetation",
+          "confidence": 0.999997,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Vegetation",
+              "probability": 0.999997
+            },
+            {
+              "label": "Food Organics",
+              "probability": 2e-06
+            },
+            {
+              "label": "Textile Trash",
+              "probability": 0.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_11",
+      "test_index": 458,
+      "filepath": "data/raw/RealWaste/Paper/Paper_54.jpg",
+      "true_label": "Paper",
+      "class_idx": 5,
+      "category": "high_conf_correct",
+      "selection_reason": "High-confidence correct (Paper, conf=1.000)",
+      "grid_path": "artifacts/xai/sample_11_high_conf_correct_paper.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Paper",
+          "confidence": 0.978808,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Paper",
+              "probability": 0.978808
+            },
+            {
+              "label": "Textile Trash",
+              "probability": 0.012319
+            },
+            {
+              "label": "Plastic",
+              "probability": 0.00262
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Paper",
+          "confidence": 0.999994,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Paper",
+              "probability": 0.999994
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 6e-06
+            },
+            {
+              "label": "Metal",
+              "probability": 0.0
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Paper",
+          "confidence": 0.999995,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Paper",
+              "probability": 0.999995
+            },
+            {
+              "label": "Miscellaneous Trash",
+              "probability": 3e-06
+            },
+            {
+              "label": "Textile Trash",
+              "probability": 1e-06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "sample_id": "sample_12",
+      "test_index": 51,
+      "filepath": "data/raw/RealWaste/Cardboard/Cardboard_416.jpg",
+      "true_label": "Cardboard",
+      "class_idx": 0,
+      "category": "high_conf_correct",
+      "selection_reason": "High-confidence correct (Cardboard, conf=1.000)",
+      "grid_path": "artifacts/xai/sample_12_high_conf_correct_cardboard.png",
+      "models": {
+        "baseline_cnn": {
+          "predicted_label": "Cardboard",
+          "confidence": 0.898577,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Cardboard",
+              "probability": 0.898577
+            },
+            {
+              "label": "Paper",
+              "probability": 0.06874
+            },
+            {
+              "label": "Glass",
+              "probability": 0.018153
+            }
+          ]
+        },
+        "mobilenet_v3_large": {
+          "predicted_label": "Cardboard",
+          "confidence": 0.999998,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Cardboard",
+              "probability": 0.999998
+            },
+            {
+              "label": "Paper",
+              "probability": 2e-06
+            },
+            {
+              "label": "Glass",
+              "probability": 0.0
+            }
+          ]
+        },
+        "efficientnet_b0": {
+          "predicted_label": "Cardboard",
+          "confidence": 0.999995,
+          "correct": true,
+          "top3": [
+            {
+              "label": "Cardboard",
+              "probability": 0.999995
+            },
+            {
+              "label": "Paper",
+              "probability": 4e-06
+            },
+            {
+              "label": "Metal",
+              "probability": 0.0
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

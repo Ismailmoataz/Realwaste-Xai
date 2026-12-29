@@ -1,0 +1,88 @@
+{
+  "all_sanity_checks_passed": true,
+  "models": [
+    {
+      "model": "baseline_cnn",
+      "total_params": 422953,
+      "val_accuracy": 0.625698,
+      "val_macro_f1": 0.630207,
+      "test_accuracy": 0.581006,
+      "test_macro_precision": 0.605259,
+      "test_macro_recall": 0.591283,
+      "test_macro_f1": 0.586726,
+      "test_weighted_f1": 0.581713,
+      "checkpoint_size_mb": 1.6274,
+      "latency_bs1_ms": 0.969,
+      "latency_bs32_ms": 0.8097,
+      "sanity_passed": true
+    },
+    {
+      "model": "mobilenet_v3_large",
+      "total_params": 4213561,
+      "val_accuracy": 0.920391,
+      "val_macro_f1": 0.918603,
+      "test_accuracy": 0.916201,
+      "test_macro_precision": 0.92441,
+      "test_macro_recall": 0.922935,
+      "test_macro_f1": 0.923104,
+      "test_weighted_f1": 0.915998,
+      "checkpoint_size_mb": 16.2708,
+      "latency_bs1_ms": 5.3772,
+      "latency_bs32_ms": 0.9519,
+      "sanity_passed": true
+    },
+    {
+      "model": "efficientnet_b0",
+      "total_params": 4019077,
+      "val_accuracy": 0.930168,
+      "val_macro_f1": 0.931845,
+      "test_accuracy": 0.924581,
+      "test_macro_precision": 0.928362,
+      "test_macro_recall": 0.934907,
+      "test_macro_f1": 0.930343,
+      "test_weighted_f1": 0.924045,
+      "checkpoint_size_mb": 15.6176,
+      "latency_bs1_ms": 11.3447,
+      "latency_bs32_ms": 1.5485,
+      "sanity_passed": true
+    }
+  ],
+  "sanity_checks": [
+    {
+      "model": "baseline_cnn",
+      "checkpoint_exists": true,
+      "checkpoint_size_mb": 1.6274,
+      "forward_shape_ok": true,
+      "forward_finite_ok": true,
+      "confusion_matrix_ok": true,
+      "test_macro_f1": 0.586726,
+      "min_macro_f1_threshold": 0.55,
+      "f1_threshold_ok": true,
+      "passed": true
+    },
+    {
+      "model": "mobilenet_v3_large",
+      "checkpoint_exists": true,
+      "checkpoint_size_mb": 16.2708,
+      "forward_shape_ok": true,
+      "forward_finite_ok": true,
+      "confusion_matrix_ok": true,
+      "test_macro_f1": 0.923104,
+      "min_macro_f1_threshold": 0.9,
+      "f1_threshold_ok": true,
+      "passed": true
+    },
+    {
+      "model": "efficientnet_b0",
+      "checkpoint_exists": true,
+      "checkpoint_size_mb": 15.6176,
+      "forward_shape_ok": true,
+      "forward_finite_ok": true,
+      "confusion_matrix_ok": true,
+      "test_macro_f1": 0.930343,
+      "min_macro_f1_threshold": 0.9,
+      "f1_threshold_ok": true,
+      "passed": true
+    }
+  ]
+}

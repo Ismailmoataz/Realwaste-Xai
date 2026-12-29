@@ -1,0 +1,4 @@
+model,total_params,val_accuracy,val_macro_f1,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,test_weighted_f1,checkpoint_size_mb,latency_bs1_ms,latency_bs32_ms,sanity_passed
+baseline_cnn,422953,0.625698,0.630207,0.581006,0.605259,0.591283,0.586726,0.581713,1.6274,0.969,0.8097,True
+mobilenet_v3_large,4213561,0.920391,0.918603,0.916201,0.92441,0.922935,0.923104,0.915998,16.2708,5.3772,0.9519,True
+efficientnet_b0,4019077,0.930168,0.931845,0.924581,0.928362,0.934907,0.930343,0.924045,15.6176,11.3447,1.5485,True

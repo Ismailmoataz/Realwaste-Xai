@@ -1,0 +1,147 @@
+{
+  "seed": 42,
+  "data_dir": "data/raw/RealWaste",
+  "manifest_path": "artifacts/splits/realwaste_splits.csv",
+  "classes": [
+    "Cardboard",
+    "Food Organics",
+    "Glass",
+    "Metal",
+    "Miscellaneous Trash",
+    "Paper",
+    "Plastic",
+    "Textile Trash",
+    "Vegetation"
+  ],
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "counts_per_split": {
+    "train": {
+      "Cardboard": 323,
+      "Food Organics": 287,
+      "Glass": 294,
+      "Metal": 551,
+      "Miscellaneous Trash": 346,
+      "Paper": 350,
+      "Plastic": 644,
+      "Textile Trash": 221,
+      "Vegetation": 304,
+      "total": 3320
+    },
+    "val": {
+      "Cardboard": 69,
+      "Food Organics": 62,
+      "Glass": 63,
+      "Metal": 119,
+      "Miscellaneous Trash": 75,
+      "Paper": 75,
+      "Plastic": 138,
+      "Textile Trash": 49,
+      "Vegetation": 66,
+      "total": 716
+    },
+    "test": {
+      "Cardboard": 69,
+      "Food Organics": 62,
+      "Glass": 63,
+      "Metal": 120,
+      "Miscellaneous Trash": 74,
+      "Paper": 75,
+      "Plastic": 139,
+      "Textile Trash": 48,
+      "Vegetation": 66,
+      "total": 716
+    },
+    "total": {
+      "Cardboard": 461,
+      "Food Organics": 411,
+      "Glass": 420,
+      "Metal": 790,
+      "Miscellaneous Trash": 495,
+      "Paper": 500,
+      "Plastic": 921,
+      "Textile Trash": 318,
+      "Vegetation": 436,
+      "total": 4752
+    }
+  },
+  "corrupt_images_count": 0,
+  "corrupt_files": [],
+  "duplicate_report": {
+    "phash_threshold": 4,
+    "total_groups": 4739,
+    "exact_duplicate_groups": 0,
+    "exact_duplicate_extra_images": 0,
+    "duplicate_or_near_duplicate_groups": 11,
+    "duplicate_or_near_duplicate_extra_images": 13,
+    "cross_class_duplicate_groups_count": 4,
+    "cross_class_duplicate_groups": [
+      {
+        "labels": [
+          "Cardboard",
+          "Metal"
+        ],
+        "filepaths": [
+          "data/raw/RealWaste/Cardboard/Cardboard_132.jpg",
+          "data/raw/RealWaste/Metal/Metal_559.jpg"
+        ]
+      },
+      {
+        "labels": [
+          "Food Organics",
+          "Metal"
+        ],
+        "filepaths": [
+          "data/raw/RealWaste/Food Organics/Food Organics_150.jpg",
+          "data/raw/RealWaste/Metal/Metal_326.jpg"
+        ]
+      },
+      {
+        "labels": [
+          "Metal",
+          "Textile Trash"
+        ],
+        "filepaths": [
+          "data/raw/RealWaste/Metal/Metal_127.jpg",
+          "data/raw/RealWaste/Textile Trash/Textile Trash_219.jpg"
+        ]
+      },
+      {
+        "labels": [
+          "Metal",
+          "Plastic"
+        ],
+        "filepaths": [
+          "data/raw/RealWaste/Metal/Metal_738.jpg",
+          "data/raw/RealWaste/Plastic/Plastic_204.jpg",
+          "data/raw/RealWaste/Plastic/Plastic_763.jpg"
+        ]
+      }
+    ]
+  },
+  "class_weights": {
+    "Cardboard": 1.142071,
+    "Food Organics": 1.285327,
+    "Glass": 1.254724,
+    "Metal": 0.66949,
+    "Miscellaneous Trash": 1.066153,
+    "Paper": 1.053968,
+    "Plastic": 0.572809,
+    "Textile Trash": 1.66918,
+    "Vegetation": 1.21345
+  },
+  "class_weights_list": [
+    1.142071,
+    1.285327,
+    1.254724,
+    0.66949,
+    1.066153,
+    1.053968,
+    0.572809,
+    1.66918,
+    1.21345
+  ]
+}

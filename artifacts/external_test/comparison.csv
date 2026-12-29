@@ -1,0 +1,4 @@
+model,realwaste_accuracy,external_accuracy,realwaste_macro_f1,external_macro_f1
+baseline_cnn,0.583691,0.252111,0.641741,0.188613
+mobilenet_v3_large,0.916309,0.55867,0.933442,0.561125
+efficientnet_b0,0.920601,0.612938,0.937637,0.614554

@@ -1,0 +1,183 @@
+{
+  "num_samples": 716,
+  "accuracy": 0.930168,
+  "macro_precision": 0.93153,
+  "macro_recall": 0.933618,
+  "macro_f1": 0.931845,
+  "weighted_precision": 0.931964,
+  "weighted_recall": 0.930168,
+  "weighted_f1": 0.93001,
+  "per_class": {
+    "Cardboard": {
+      "precision": 0.985507,
+      "recall": 0.985507,
+      "f1": 0.985507,
+      "support": 69
+    },
+    "Food Organics": {
+      "precision": 0.967742,
+      "recall": 0.967742,
+      "f1": 0.967742,
+      "support": 62
+    },
+    "Glass": {
+      "precision": 0.910448,
+      "recall": 0.968254,
+      "f1": 0.938462,
+      "support": 63
+    },
+    "Metal": {
+      "precision": 0.870229,
+      "recall": 0.957983,
+      "f1": 0.912,
+      "support": 119
+    },
+    "Miscellaneous Trash": {
+      "precision": 0.864865,
+      "recall": 0.853333,
+      "f1": 0.85906,
+      "support": 75
+    },
+    "Paper": {
+      "precision": 0.960526,
+      "recall": 0.973333,
+      "f1": 0.966887,
+      "support": 75
+    },
+    "Plastic": {
+      "precision": 0.97561,
+      "recall": 0.869565,
+      "f1": 0.91954,
+      "support": 138
+    },
+    "Textile Trash": {
+      "precision": 0.893617,
+      "recall": 0.857143,
+      "f1": 0.875,
+      "support": 49
+    },
+    "Vegetation": {
+      "precision": 0.955224,
+      "recall": 0.969697,
+      "f1": 0.962406,
+      "support": 66
+    }
+  },
+  "confusion_matrix": [
+    [
+      68,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      60,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    [
+      0,
+      0,
+      61,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      2,
+      114,
+      1,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      64,
+      2,
+      0,
+      5,
+      1
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      1,
+      73,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      11,
+      3,
+      0,
+      120,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      4,
+      1,
+      1,
+      42,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      64
+    ]
+  ],
+  "split": "val",
+  "model_name": "efficientnet_b0",
+  "device": "cuda",
+  "inference_latency": {
+    "batch_1": {
+      "batch_size": 1,
+      "ms_per_batch": 7.2076,
+      "ms_per_image": 7.2076
+    },
+    "batch_32": {
+      "batch_size": 32,
+      "ms_per_batch": 51.3378,
+      "ms_per_image": 1.6043
+    }
+  },
+  "checkpoint_size_mb": 15.6176
+}
