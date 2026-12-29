@@ -43,7 +43,8 @@ All results come from one training seed (42).
 | `artifacts/external_test/` | Generalization test results |
 | `artifacts/background_test/` | Background removal test results |
 | `RealWaste Presentation.pptx` | Presentation |
-| `Selected Topics in Ai w Diagram.pdf` | Paper |
+| `RealWaste Paper.pdf` | Paper |
+| `RealWaste_Notebook.ipynb` | Notebook with all the main results |
 
 ## Setup
 
@@ -59,6 +60,10 @@ The datasets are not included. Download them and place them as follows:
 ## Run
 
 ```bash
+# Notebook
+pip install notebook
+jupyter notebook RealWaste_Notebook.ipynb
+
 # App
 streamlit run app/streamlit_app.py
 
